@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const raw = JSON.parse(fs.readFileSync(path.join(ROOT, "projects-data.json"), "utf8"));
-const BASE = "https://example.com";
+const BASE = "https://www.godrejprojectsales.com";
 const LASTMOD = "2026-11-26";
 
 // Published scope: Delhi NCR only — these four cities.

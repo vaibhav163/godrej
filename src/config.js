@@ -4,7 +4,7 @@ export const SITE = {
   // PLACEHOLDER DOMAIN — the real domain is not fixed yet. Change this one
   // line (and rebuild / re-run tools/gen-data.mjs for sitemap + canonicals)
   // when the domain is decided.
-  url: "https://example.com",
+  url: "https://www.godrejprojectsales.com",
   name: "Godrej Properties — Authorized Channel Partner",
   builder: "Godrej Properties",
   phoneDisplay: "+91 87997 56026",
