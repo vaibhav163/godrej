@@ -21,6 +21,10 @@ function eligible(pathname) {
   return false;
 }
 
+// Projects whose hero is the branded "photo coming soon" graphic — the popup
+// skips the photo header for them (the graphic repeats the project name).
+const PLACEHOLDER_SLUGS = new Set(["godrej-astra", "godrej-summit", "godrej-verano", "the-plaza-at-godrej-woods"]);
+
 export default function LeadPopup() {
   const { pathname } = useLocation();
   const toast = useToast();
@@ -37,7 +41,7 @@ export default function LeadPopup() {
   const slugMatch = pathname.match(/^\/projects\/([a-z0-9-]+)$/);
   const urlProject = slugMatch ? projectBySlug(slugMatch[1]) : null;
   const sel = projectBySlug(project);
-  const heroImg = (sel && sel.hero) || (PROJECTS[0] && PROJECTS[0].hero) || "";
+  const heroImg = (sel && sel.hero && !PLACEHOLDER_SLUGS.has(sel.slug)) ? sel.hero : "";
   const heading = sel ? sel.name : "Godrej Properties Projects";
 
   useEffect(() => {
