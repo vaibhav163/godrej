@@ -189,6 +189,7 @@
   .corridor h3{ font-size:1.25rem; margin-bottom:6px; }
   .corridor p{ color:var(--on-dark-muted); font-size:.94rem; }
   .corridor b{ color:var(--gold-bright); }
+  .corridor img{ width:100%; height:140px; object-fit:cover; border-radius:var(--radius); margin-top:12px; }
 
   /* ---------- Detail page ---------- */
   .crumbs{ padding-top:22px; font-size:.9rem; color:var(--muted); display:flex; flex-wrap:wrap; gap:6px; align-items:center; }
@@ -234,7 +235,7 @@
   .p-loc{ margin-top:6px; font-weight:700; color:var(--gold-bright); letter-spacing:.02em; }
 
   .anchor-nav{
-    position:sticky; top:0; z-index:50; margin-top:18px;
+    position:static; top:0; z-index:50; margin-top:18px;
     background:var(--dark); border-radius:12px; box-shadow:var(--shadow);
     display:flex; align-items:center; gap:6px; padding:8px 10px; flex-wrap:wrap;
   }
@@ -310,7 +311,9 @@
   }
   .plan-card h3{ font-size:1.25rem; }
   .plan-card p{ color:var(--muted); font-size:.92rem; }
-
+  .plan-card img{ width:100%;
+    height:300px; 
+  aspect-ratio:4/3; object-fit:cover; border-radius:10px; }
   .price-wrap{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden; }
   table.price{ width:100%; border-collapse:collapse; }
   table.price th, table.price td{ padding:14px 18px; text-align:left; }
@@ -469,9 +472,9 @@
   }
 
 /* Lead popup — home / project / city pages, once per session */
-.leadpop-overlay{ position:fixed; inset:0; background:rgba(8,12,10,.58); display:flex; align-items:center; justify-content:center; padding:16px; z-index:110; animation:leadpop-fade .25s ease; }
-.leadpop-wrap{ position:relative; width:100%; max-width:430px; max-height:92vh; overflow:auto; animation:leadpop-pop .28s ease; }
-.leadpop-wrap form.enquiry{ margin:0; }
+.leadpop-overlay{ position:fixed; inset:0; background:rgba(8,12,10,.58); display:flex; align-items:center; justify-content:center; padding:16px; z-index:100; height:100%; animation:leadpop-fade .25s ease; }
+.leadpop-wrap{ position:relative; width:100%; max-width:430px; max-height:80vh; overflow:auto; animation:leadpop-pop .28s ease; }
+.leadpop-wrap form.enquiry{ margin:10px; }
 .leadpop-close{ position:absolute; top:6px; right:10px; z-index:2; background:none; border:0; font-size:1.75rem; line-height:1; cursor:pointer; color:var(--muted); padding:6px 8px; }
 .leadpop-close:hover{ color:var(--ink); }
 /* Lead popup v2 (2026-11-30) — photo header, project-name heading, two-column fields, consent, rust submit */
