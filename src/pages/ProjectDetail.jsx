@@ -245,7 +245,7 @@ export default function ProjectDetail() {
   const planConfigs = isWoods ? ["2 BHK", "3 BHK", "4 BHK", "5 BHK"] : (configs.length ? configs : ["Layout"]);
   const activePlan = planTab || (planConfigs.includes("4 BHK") ? "4 BHK" : planConfigs[planConfigs.length - 1] || "Layout");
   const officialPlan = isWoods ? { "3 BHK": W + "floorplan-3bhk-crop.webp", "4 BHK": W + "floorplan-4bhk-a-crop.webp", "5 BHK": W + "floorplan-4bhk-b-crop.webp" }[activePlan] : null;
-  const planImg = officialPlan || "/images/gen/floor-plan-generic.webp";
+  const planImg = officialPlan || "/images/gen/floor-plan-" + (activePlan.replace(/\D/g, "") || "3") + "bhk.webp";
   const priceRows = isWoods
     ? ["2 BHK", "3 BHK", "4 BHK", "5 BHK"].map((c) => ({ config: c, size: "On Request", price: c === "4 BHK" ? "From ₹5.89 Cr*" : "On Request" }))
     : configs.length
@@ -489,15 +489,15 @@ export default function ProjectDetail() {
             </div>
             <button type="button" className={"gp2-plan" + (officialPlan ? " official" : "")} onClick={() => openPopup(p, "Floor Plans")}
               aria-label={"View " + activePlan + " floor plan of " + p.name + " — opens enquiry form"}>
-              <img src={planImg} alt={activePlan + (officialPlan ? " floor plan of " + p.name + " (official plan)" : " layout preview (representative, blurred)")} loading="eager" decoding="async" width="1000" height="720" />
-              {!officialPlan && <span className="gp2-plan-lock"><Ic n="lock" s={20} /> Tap to View {activePlan} Floor Plan</span>}
+              <img src={planImg} alt={activePlan + (officialPlan ? " floor plan of " + p.name + " (official plan)" : " layout preview (representative layout, clear preview)")} loading="eager" decoding="async" width="1000" height="720" />
+              {!officialPlan && <span className="gp2-plan-lock"><Ic n="lock" s={20} /> Get Actual {activePlan} Floor Plan</span>}
             </button>
             <div className="gp2-plan-thumbs">
               {planConfigs.map((c) => (
                 <button type="button" key={c} className={activePlan === c ? "active" : ""} onClick={() => setPlanTab(c)} aria-label={c + " plan"}>
-                  <img src={(isWoods && { "3 BHK": W + "floorplan-3bhk-crop.webp", "4 BHK": W + "floorplan-4bhk-a-crop.webp", "5 BHK": W + "floorplan-4bhk-b-crop.webp" }[c]) || "/images/gen/floor-plan-generic.webp"} alt="" loading="eager" decoding="async" /></button>))}
+                  <img src={(isWoods && { "3 BHK": W + "floorplan-3bhk-crop.webp", "4 BHK": W + "floorplan-4bhk-a-crop.webp", "5 BHK": W + "floorplan-4bhk-b-crop.webp" }[c]) || "/images/gen/floor-plan-" + (c.replace(/\D/g, "") || "3") + "bhk.webp"} alt="" loading="eager" decoding="async" /></button>))}
             </div>
-            <p className="gp2-plan-cap">{officialPlan ? "Official " + activePlan + " floor plan as published by Godrej Properties — tap for full details on enquiry" : "Representative layout preview — actual " + p.name + " plans shared on enquiry"}</p>
+            <p className="gp2-plan-cap">{officialPlan ? "Official " + activePlan + " floor plan as published by Godrej Properties — tap for full details on enquiry" : "Representative layout shown clear — actual " + p.name + " plans shared on enquiry"}</p>
           </div>
           <div className="gp2-plan-side">
             <div className="gp2-plan-facts-card">
