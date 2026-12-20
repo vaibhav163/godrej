@@ -3,7 +3,7 @@ import { Link, useSearchParams } from "react-router-dom";
 import ProjectCard, { SkeletonCards } from "../components/ProjectCard.jsx";
 import Seo from "../components/Seo.jsx";
 import { CITIES, SITE } from "../config.js";
-import { PROJECTS } from "../data/projects.js";
+import { PROJECTS, sortProjects } from "../data/projects.js";
 import { track } from "../lib/tracking.js";
 
 const TYPES = ["Residential", "Commercial"];
@@ -16,6 +16,7 @@ export default function Projects() {
   const city = params.get("city") || "";
   const type = params.get("type") || "";
   const status = params.get("status") || "";
+  const bhk = params.get("bhk") || "";
 
   useEffect(() => {
     track("page_view", { view: "projects" });
@@ -31,7 +32,12 @@ export default function Projects() {
   };
 
   const results = useMemo(() => {
-    return PROJECTS.filter((p) => {
+    return sortProjects(PROJECTS).filter((p) => {
+      if (bhk === "villa" && !/villa/i.test(p.config)) return false;
+      if (bhk && bhk !== "villa") {
+        const nums = (p.config.match(/[0-9]+(?:\.[0-9]+)?(?=\s*(?:,|&|\+|BHK))/g) || []).map(Number);
+        if (!nums.includes(Number(bhk))) return false;
+      }
       if (city && p.city !== city) return false;
       if (type && p.type !== type) return false;
       if (status === "Upcoming") {
@@ -43,13 +49,13 @@ export default function Projects() {
       }
       return true;
     });
-  }, [q, city, type, status]);
+  }, [q, city, type, status, bhk]);
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "ItemList",
     name: "All Godrej Properties Projects",
-    itemListElement: PROJECTS.map((p, i) => ({
+    itemListElement: sortProjects(PROJECTS).map((p, i) => ({
       "@type": "ListItem",
       position: i + 1,
       name: p.name + " — " + (p.location || p.cityName),

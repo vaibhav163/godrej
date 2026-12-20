@@ -1250,13 +1250,31 @@ export const PROJECTS = [
 export function projectBySlug(slug) {
   return PROJECTS.find((p) => p.slug === slug) || null;
 }
+// Status priority (user order): New Launch first, then Ongoing, then
+// Under Construction, then Delivered / Possession Ready, then Sold Out.
+export const STATUS_RANK = {
+  "New Launch": 0,
+  "Ongoing": 1,
+  "Under Construction": 2,
+  "Delivered": 3,
+  "Possession Ready": 3,
+  "Ready to Move": 3,
+  "Sold Out": 4,
+};
+export function sortProjects(list) {
+  return [...list].sort(
+    (a, b) =>
+      (STATUS_RANK[a.status] ?? 9) - (STATUS_RANK[b.status] ?? 9) ||
+      a.name.localeCompare(b.name)
+  );
+}
 export function projectsByCity(city) {
-  return PROJECTS.filter((p) => p.city === city);
+  return sortProjects(PROJECTS.filter((p) => p.city === city));
 }
 export function relatedProjects(p, n = 3) {
   const sameCity = PROJECTS.filter((x) => x.slug !== p.slug && x.city === p.city);
   const sameType = PROJECTS.filter((x) => x.slug !== p.slug && x.city !== p.city && x.type === p.type);
-  return [...sameCity, ...sameType].slice(0, n);
+  return sortProjects([...sameCity, ...sameType]).slice(0, n);
 }
 export function waLink(text) {
   return "https://wa.me/" + SITE.whatsapp + "?text=" + encodeURIComponent(text);
