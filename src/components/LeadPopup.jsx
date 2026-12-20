@@ -8,7 +8,7 @@ import { useToast } from "./Toast.jsx";
 // Minimalist lead popup (Arihant style): photo, Project, Name, Mobile,
 // one button. Project preselected on project pages / Get Price clicks,
 // selectable elsewhere; project name goes in the enquiry email.
-// Auto-opens once per session — 25s on homepage + project pages (hero form first), 6s elsewhere.
+// Auto-opens once per session — 25s on project pages (hero form first), 6s homepage/elsewhere.
 // Any CTA can open it instantly: window.dispatchEvent(new CustomEvent(
 //   "open-lead-popup", { detail: { slug, intent } }))
 const SEEN_KEY = "leadpop-seen";
@@ -51,7 +51,7 @@ export default function LeadPopup() {
       setIntent("Enquiry");
       setOpen(true);
       try { sessionStorage.setItem(SEEN_KEY, "1"); } catch (e) {}
-    }, pathname === "/" || /^\/projects\/[a-z0-9-]+$/.test(pathname) ? 25000 : 6000);
+    }, /^\/projects\/[a-z0-9-]+$/.test(pathname) ? 25000 : 6000);
     return () => clearTimeout(t);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [pathname]);

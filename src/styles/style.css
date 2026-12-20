@@ -43,8 +43,8 @@
 
   /* ---------- Header ---------- */
   .site-head{
-    position:sticky; top:0; z-index:60; background:var(--dark); color:var(--on-dark);
-    border-bottom:2px solid var(--gold-bright);
+    position:sticky; top:0; z-index:60; background:#06283d; color:#fff;
+    border-bottom:none;
   }
   .head-in{ display:flex; align-items:center; gap:18px; padding-block:12px; }
   .brand{ display:flex; flex-direction:row; align-items:center; gap:12px; text-decoration:none; color:var(--on-dark); margin-right:auto; }
@@ -63,10 +63,10 @@
   .main-nav a:hover{ background:rgba(255,255,255,.08); }
   .main-nav a[aria-current="page"]{ color:var(--gold-bright); }
   .head-call{
-    display:inline-flex; align-items:center; gap:8px; background:var(--gold-bright); color:#fff;
+    display:inline-flex; align-items:center; gap:8px; background:#e01f26; color:#fff;
     font-weight:800; text-decoration:none; padding:10px 16px; border-radius:10px; white-space:nowrap;
   }
-  .head-call:hover{ background:var(--gold); color:#fff; }
+  .head-call:hover{ background:#c4141c; color:#fff; }
   .nav-toggle{ display:none; background:none; border:1px solid rgba(255,255,255,.35); color:var(--on-dark); border-radius:8px; padding:8px 12px; font-weight:700; }
   @media (max-width:820px){
     .head-in{ gap:10px; }
@@ -76,7 +76,7 @@
     .brand-sub{ display:none; }
     .nav-toggle{ display:block; }
     .main-nav{
-      display:none; position:absolute; top:100%; left:0; right:0; background:var(--dark);
+      display:none; position:absolute; top:100%; left:0; right:0; background:#06283d;
       flex-direction:column; padding:10px 20px 16px; border-bottom:2px solid var(--gold-bright);
     }
     .main-nav.open{ display:flex; }
