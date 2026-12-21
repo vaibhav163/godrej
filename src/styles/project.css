@@ -329,3 +329,30 @@
 .gp2-sec{padding:48px 0 26px}
 @media(max-width:900px){.gp2-leaves{width:130px;top:-40px}.gp2-hero-in{grid-template-columns:1fr}}
 .gp2-plan.official img{filter:none;transform:none;object-fit:contain;background:#fff}
+
+/* Preview fix 2026-12-21 (responsive audit): bottom enquiry form + hero
+   column min-content pushed past the right edge at 390px. Grid tracks get
+   minmax(0,1fr) and children min-width:0 so the form fits the card;
+   mobile form padding restored (later pixel-pass rule had overridden it).
+   No desktop/design/content change. */
+@media(max-width:1024px){
+  .gp2-final-in{grid-template-columns:minmax(0,1fr)}
+  .gp2-final-copy,.gp2-final-form{min-width:0}
+  .gp2-form{max-width:100%}
+}
+@media(max-width:900px){
+  .gp2-hero-in{grid-template-columns:minmax(0,1fr)}
+  .gp2-hero-in>*{min-width:0}
+  .gp2-price-box{min-width:0;max-width:100%}
+  .gp2-cta-row .gp2-btn{min-width:0}
+}
+@media(max-width:520px){
+  .gp2-form{padding:24px 20px}
+  .gp2-final-in{padding:36px 20px}
+}
+@media(max-width:1024px){
+  /* same min-content guard for every project-page split (price table
+     min-width was widening its column past the viewport at 390px) */
+  .gp2-split,.gp2-split.ov,.gp2-split.about,.gp2-split.why,.gp2-split.price,.gp2-split.plan,.gp2-split.loc,.gp2-split.faq{grid-template-columns:minmax(0,1fr)}
+  .gp2-split>*{min-width:0}
+}
