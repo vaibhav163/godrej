@@ -18,7 +18,7 @@ export default function CityPage({ citySlug }) {
   }, [city, meta]);
   if (!meta) return <NotFound />;
 
-  const title = "Godrej Projects in " + meta.name + " — Godrej Properties | Authorized Channel Partner";
+  const title = "Godrej Projects in " + meta.name + " — Godrej Properties |  ";
   const description =
     "Explore " +
     list.length +

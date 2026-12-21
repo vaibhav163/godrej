@@ -20,7 +20,7 @@ export default function Footer() {
                 loading="lazy"
                 decoding="async"
               />
-              <h3>Godrej Properties — Authorized Channel Partner</h3>
+              <h3>Godrej Properties —  </h3>
               <p style={{ maxWidth: "44ch" }}>
                 Residential and commercial projects by Godrej Properties
                 across Noida, Greater Noida, Gurgaon and Delhi. Enquiries:{" "}
@@ -66,7 +66,7 @@ export default function Footer() {
           </div>
           <div className="disclaimer">
             <p>
-              <b>Disclaimer:</b> This website is owned and operated by an <b>authorized channel partner</b> of
+              <b>Disclaimer:</b> This website is owned and operated by an <b> </b> of
               Godrej Properties and is <b>not</b> the official website of Godrej Properties (the official
               website is godrejproperties.com). Project names,
               images and details are shown for information only; images are representative renders and may
@@ -77,7 +77,7 @@ export default function Footer() {
               haryanarera.gov.in, rera.delhi.gov.in) and on the developer’s official website before booking. Projects shown
               without a RERA number may not yet be registered or the number is being re-verified.
             </p>
-            <p>© 2026 Godrej Properties — Authorized Channel Partner. All rights reserved.</p>
+            <p>© 2026 Godrej Properties —  . All rights reserved.</p>
           </div>
         </div>
       </footer>

@@ -162,7 +162,7 @@ export default function Home() {
         <div className="gh-wrap gh-hero-in">
           <p className="gh-eyebrow light">Premium Residential Projects by <b>Godrej Properties</b></p>
           <h1>Find Your Dream Home<br />in Delhi NCR</h1>
-          <p className="gh-lede">Explore premium 2 BHK, 3 BHK &amp; 4 BHK flats by Godrej Properties in Noida, Greater Noida, Gurgaon and Delhi. Authorized channel partner desk — new launches first.</p>
+          <p className="gh-lede">Explore premium 2 BHK, 3 BHK &amp; 4 BHK flats by Godrej Properties in Noida, Greater Noida, Gurgaon and Delhi.   desk — new launches first.</p>
           <div className="gh-cta-row">
             <Link className="gh-btn gold lg" to="/projects">Explore Projects →</Link>
             <button type="button" className="gh-btn outline lg" onClick={() => openPopup(SORTED[0].slug, "Site Visit")}>▦ Book a Site Visit</button>
@@ -499,7 +499,7 @@ export default function Home() {
                   onChange={(e) => setForm({ ...form, message: e.target.value })} />
               </label>
               <button type="submit" className="gh-btn lg full" disabled={sending}>{sending ? "Sending…" : "Submit Enquiry →"}</button>
-              <p className="fineprint">Authorized channel partner desk. Submitting sends your details by email; prices confirmed on enquiry.</p>
+              <p className="fineprint">  desk. Submitting sends your details by email; prices confirmed on enquiry.</p>
             </form>
           </div>
         </div>

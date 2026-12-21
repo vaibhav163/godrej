@@ -5,7 +5,7 @@ export const SITE = {
   // line (and rebuild / re-run tools/gen-data.mjs for sitemap + canonicals)
   // when the domain is decided.
   url: "https://www.godrejprojectsales.com",
-  name: "Godrej Properties — Authorized Channel Partner",
+  name: "Godrej Properties —  ",
   builder: "Godrej Properties",
   phoneDisplay: "+91 70429 63903",
   phoneIntl: "917042963903",

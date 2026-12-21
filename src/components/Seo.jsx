@@ -48,7 +48,7 @@ export default function Seo({ title, description, path = "", image, jsonLd }) {
 // The per-page SEO values for the main (non-project) pages.
 export const PAGE_SEO = {
   home: {
-    t: "Godrej Properties Projects in Noida, Greater Noida, Gurgaon & Delhi | Authorized Channel Partner",
+    t: "Godrej Properties Projects in Noida, Greater Noida, Gurgaon & Delhi |  ",
     d: "Explore 34 Godrej Properties projects — Godrej Riverine, Godrej Majesty, Crown Residences at Godrej Golf Links, Godrej Miraya, Godrej Connaught One and more across Noida, Greater Noida, Gurgaon and Delhi. Call +91 70429 63903.",
   },
   projects: {
@@ -56,15 +56,15 @@ export const PAGE_SEO = {
     d: "Browse all 34 Godrej Properties projects in Delhi NCR: residences, townships and commercial spaces across Noida, Greater Noida, Gurgaon and Delhi. Prices, galleries and RERA details. Call +91 70429 63903.",
   },
   about: {
-    t: "About Godrej Properties | Authorized Channel Partner",
+    t: "About Godrej Properties |  ",
     d: "Godrej Properties is the real estate arm of the Godrej Group (legacy since 1897), developing homes and workplaces across India. Learn about the NCR portfolio and this authorized channel-partner website.",
   },
   contact: {
     t: "Enquire — Godrej Properties Projects | Call +91 70429 63903",
-    d: "Enquire about any Godrej Properties project: price lists, availability, site visits and booking assistance from the authorized channel partner desk. Call or WhatsApp +91 70429 63903.",
+    d: "Enquire about any Godrej Properties project: price lists, availability, site visits and booking assistance from the   desk. Call or WhatsApp +91 70429 63903.",
   },
   notfound: {
-    t: "Page Not Found (404) | Godrej Properties — Authorized Channel Partner",
+    t: "Page Not Found (404) | Godrej Properties —  ",
     d: "The page you requested could not be found. Browse all Godrej Properties projects in Noida, Greater Noida, Gurgaon and Delhi instead.",
   },
 };

@@ -8,7 +8,7 @@ export function BlogList() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Blog",
-    name: "Godrej Properties Project Guides — Authorized Channel Partner",
+    name: "Godrej Properties Project Guides —  ",
     url: SITE.url + "/blogs",
     blogPost: BLOGS.map((b) => ({
       "@type": "BlogPosting",
@@ -20,7 +20,7 @@ export function BlogList() {
   return (
     <div className="wrap">
       <Seo
-        title="Blogs & Buyer Guides | Godrej Properties Projects — Authorized Channel Partner"
+        title="Blogs & Buyer Guides | Godrej Properties Projects —  "
         description="Buyer guides for Godrej Properties projects in Noida, Greater Noida, Gurgaon and Delhi — prices, floor plans, RERA details and site-visit checks. Call +91 70429 63903."
         path="blogs"
         jsonLd={jsonLd}

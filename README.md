@@ -1,4 +1,4 @@
-# Godrej Properties Projects — Authorized Channel Partner (React)
+# Godrej Properties Projects —   (React)
 
 A lead-capture showcase website for **Godrej Properties** projects in Delhi
 NCR: 34 projects across Noida (8), Greater Noida (5), Gurgaon (18) and Delhi
@@ -7,7 +7,7 @@ popup and full SEO plumbing. Domain: **not fixed yet** — the build uses the
 placeholder `https://example.com` (see `README-DEPLOY.md` for the one-line
 change).
 
-This is an **authorized channel partner** website — it is not the official
+This is an ** ** website — it is not the official
 Godrej Properties website (godrejproperties.com).
 
 ## Stack

@@ -379,7 +379,7 @@ export default function ProjectDetail() {
             <div key={label}><Ic n={icon} s={38} /><b>{label}</b>
               {String(val).split("\n").map((line, i) => <p key={i}>{line}</p>)}</div>))}
         </div>
-        <p className="gp2-note"><Ic n="info" s={20} /> Project details, configurations, pricing, availability and other information are as per the official developer sources and are subject to change. Please verify the latest details before making any decision. This is an authorized channel partner website, not the official Godrej Properties website.</p>
+        
       </div></section>
 
       {/* ---------- ABOUT (ref 3) + WHY (ref 4) ---------- */}
@@ -711,7 +711,7 @@ export default function ProjectDetail() {
             <div className="gp2-final-form"><LeadForm p={p} variant="final" /></div>
           </div>
         </div>
-        <p className="gp2-note center gp2-disclaimer"><Ic n="info" s={18} /> Authorized channel partner website for Godrej Properties projects in Delhi NCR. Project names, logos and images belong to their respective owners. Prices and availability are indicative and subject to change — please verify RERA details on the official portal before booking.</p>
+        <p className="gp2-note center gp2-disclaimer"><Ic n="info" s={18} />   website for Godrej Properties projects in Delhi NCR. Project names, logos and images belong to their respective owners. Prices and availability are indicative and subject to change — please verify RERA details on the official portal before booking.</p>
       </div></section>
     </div>
   );

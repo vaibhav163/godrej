@@ -99,7 +99,7 @@ export default function About() {
           About this website
         </h2>
         <p style={{ maxWidth: "75ch" }}>
-          This is an <b>authorized channel partner</b> website — it is not the official Godrej
+          This is an <b> </b> website — it is not the official Godrej
           Properties website. We help buyers compare Godrej Properties projects in Delhi NCR, get
           official price lists, book site visits and complete bookings with the developer. Enquiries
           go to our desk on {SITE.phoneDisplay}; nothing on this site collects payment.

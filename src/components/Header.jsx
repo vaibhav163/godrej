@@ -13,8 +13,8 @@ export default function Header() {
           <img className="brand-logo" src={SITE.logo} alt="Godrej Properties logo" width="120" height="38" />
           <span className="brand-divider" aria-hidden="true" />
           <span className="brand-text">
-            <span className="brand-name">Project Sales</span>
-            <span className="brand-sub">Authorized Channel Partner</span>
+            
+            <span className="brand-sub"> </span>
           </span>
         </Link>
         <button

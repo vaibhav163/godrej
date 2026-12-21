@@ -4,7 +4,7 @@
     "react-dom": "^18.3.1",
     "react-router-dom": "^6.26.0"
   },
-  "description": "Godrej Properties projects in Noida, Greater Noida, Gurgaon & Delhi — Authorized Channel Partner website (React)",
+  "description": "Godrej Properties projects in Noida, Greater Noida, Gurgaon & Delhi —   website (React)",
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.1",
     "vite": "^5.4.0"
