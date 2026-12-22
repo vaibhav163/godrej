@@ -48,8 +48,8 @@ export default function Seo({ title, description, path = "", image, jsonLd }) {
 // The per-page SEO values for the main (non-project) pages.
 export const PAGE_SEO = {
   home: {
-    t: "Godrej Properties Projects in Noida, Greater Noida, Gurgaon & Delhi |  ",
-    d: "Explore 34 Godrej Properties projects — Godrej Riverine, Godrej Majesty, Crown Residences at Godrej Golf Links, Godrej Miraya, Godrej Connaught One and more across Noida, Greater Noida, Gurgaon and Delhi. Call +91 70429 63903.",
+    t: "Godrej Projects in Noida, Greater Noida & Gurgaon | Godrej Project Sales",
+    d: "Explore Godrej Properties in Noida, Greater Noida and Gurgaon with Godrej Project Sales. Find 2, 3 & 4 BHK flats, new launches, prices and floor plans.",
   },
   projects: {
     t: "All Godrej Properties Projects — Noida, Greater Noida, Gurgaon & Delhi",
