@@ -53,7 +53,7 @@ export const PAGE_SEO = {
   },
   projects: {
     t: "All Godrej Properties Projects — Noida, Greater Noida, Gurgaon & Delhi",
-    d: "Browse all 34 Godrej Properties projects in Delhi NCR: residences, townships and commercial spaces across Noida, Greater Noida, Gurgaon and Delhi. Prices, galleries and RERA details. Call +91 70429 63903.",
+    d: "Browse all 35 Godrej Properties projects in Delhi NCR: residences, townships and commercial spaces across Noida, Greater Noida, Gurgaon and Delhi. Prices, galleries and RERA details. Call +91 70429 63903.",
   },
   about: {
     t: "About Godrej Properties |  ",

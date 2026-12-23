@@ -1244,6 +1244,45 @@ export const PROJECTS = [
   "metaDesc": "Godrej Verano — Residential project by Godrej Properties at Sector 63A, Golf Course Extension Road, Gurugram. 3, 4 & 5 BHK residences. Prices from ₹5.91 Cr onwards. RERA: RC/REP/HARERA/GGM/1081/813/2026/53. Call +91 70429 63903 for details.",
   "sourceUrl": "https://www.godrejproperties.com/gurugram/residential/godrej-verano",
   "partial": false
+ },
+ {
+  "slug": "godrej-golf-reserve",
+  "city": "greater-noida",
+  "cityName": "Greater Noida",
+  "name": "Godrej Golf Reserve",
+  "location": "Sector DMIC-1, Delhi Mumbai Industrial Corridor (DMIC), Greater Noida",
+  "type": "Residential",
+  "status": "New Launch",
+  "config": "1, 2 & 3 BHK residences",
+  "startingPrice": "",
+  "rera": "UPRERAPRJ800585/12/2026",
+  "reraNote": "",
+  "overview": "Godrej Golf Reserve is a new launch residential project by Godrej Properties at Plot RE-3, Sector DMIC-1, in the Delhi Mumbai Industrial Corridor (DMIC Integrated Industrial Township, IITGNL), Greater Noida. The project is also searched and marketed as Godrej DMIC and Godrej Global Business City. It offers 1, 2 & 3 BHK residences set amidst expansive greens and open landscapes, with a thoughtfully designed 9-hole golf course at its heart, on a project land parcel of 91,135 square metres as published in the official disclaimer. Possession is listed as October 2031 on the official Godrej Properties website. Prices and unit sizes are available on request — final pricing, payment plans and availability are confirmed on enquiry. The project is registered with UP RERA under registration number UPRERAPRJ800585/12/2026.",
+  "locality": "Sector DMIC-1 in the Delhi Mumbai Industrial Corridor places Godrej Golf Reserve in Greater Noida's DMIC Integrated Industrial Township (IITGNL), near Ghodi Bachheda, Greater Noida 201310. As published on the official project page (source: Google Maps), the neighbourhood is about 50 minutes from Noida International Airport, Jewar, 20 minutes from the Eastern Peripheral Expressway, 20 minutes from Knowledge Park II and 18 minutes from Cambridge School, Greater Noida. Share your commute and lifestyle priorities with our desk and we will help you judge how this location fits.",
+  "highlights": [
+   "1, 2 & 3 BHK residences by Godrej Properties",
+   "New Launch at Sector DMIC-1, Delhi Mumbai Industrial Corridor (DMIC), Greater Noida — also marketed as Godrej DMIC / Godrej Global Business City",
+   "9-hole golf course amidst expansive greens and open landscapes",
+   "Project land parcel of 91,135 square metres (official disclaimer)",
+   "Possession listed as October 2031 (official listing)",
+   "Price and sizes on request",
+   "RERA registered — UPRERAPRJ800585/12/2026"
+  ],
+  "amenities": [],
+  "locationAdvantages": [],
+  "priceHeader": [],
+  "priceRows": [],
+  "hero": "/images/projects/godrej-golf-reserve/hero.webp",
+  "gallery": [
+   "/images/projects/godrej-golf-reserve/gallery-1.webp",
+   "/images/projects/godrej-golf-reserve/gallery-2.webp"
+  ],
+  "plans": [],
+  "locationMap": "",
+  "metaTitle": "Godrej Golf Reserve, Sector DMIC-1, Greater Noida | Godrej Properties — 1, 2 & 3 BHK, Price on Request",
+  "metaDesc": "Godrej Golf Reserve (Godrej DMIC / Godrej Global Business City) — new launch 1, 2 & 3 BHK residences by Godrej Properties at Sector DMIC-1, Delhi Mumbai Industrial Corridor, Greater Noida, with a 9-hole golf course. Possession Oct 2031. RERA: UPRERAPRJ800585/12/2026. Price on request — call +91 70429 63903.",
+  "sourceUrl": "https://www.godrejproperties.com/noida/residential/godrej-golf-reserve",
+  "partial": false
  }
 ];
 
