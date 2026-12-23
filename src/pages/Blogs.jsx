@@ -98,10 +98,10 @@ export function BlogPost() {
           {renderBody(b.body)}
           <div className="blog-cta">
             <p>
-              <strong>Interested in Godrej Arden?</strong> Get the latest price list, unit availability and a site visit.
+              <strong>Interested in {b.ctaName || "Godrej Arden"}?</strong> Get the latest price list, unit availability and a site visit.
             </p>
             <p>
-              <Link className="btn" to="/projects/godrej-arden">View Godrej Arden project</Link>{" "}
+              <Link className="btn" to={"/projects/" + (b.projectSlug || "godrej-arden")}>View {b.ctaName || "Godrej Arden"} project</Link>{" "}
               <a className="btn ghost" href={"tel:+" + SITE.phoneIntl}>☎ {SITE.phoneDisplay}</a>
             </p>
           </div>
