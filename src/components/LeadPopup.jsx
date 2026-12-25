@@ -20,6 +20,7 @@ function eligible(pathname) {
     pathname === "/" ||
     /^\/projects\/[a-z0-9-]+$/.test(pathname) ||
     /^\/projects-in-[a-z-]+$/.test(pathname) ||
+    /^\/(?:[2-5]bhk|residential|commercial)-projects$/.test(pathname) ||
     pathname === "/blogs" ||
     /^\/blogs\/[a-z0-9-]+$/.test(pathname)
   );

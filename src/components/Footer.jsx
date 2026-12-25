@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { CITIES, SITE } from "../config.js";
+import { LANDINGS, landingProjects } from "../data/landings.js";
 import { PROJECTS, waLink } from "../data/projects.js";
 import { track } from "../lib/tracking.js";
 
@@ -36,6 +37,18 @@ export default function Footer() {
                 {CITIES.map((c) => (
                   <li key={c.slug}>
                     <Link to={"/projects-in-" + c.slug}>Godrej Projects in {c.name}</Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            <nav aria-label="Projects by configuration and type">
+              <h3>Projects by Configuration</h3>
+              <ul>
+                {LANDINGS.map((l) => (
+                  <li key={l.slug}>
+                    <Link to={"/" + l.slug}>
+                      Godrej {l.label} ({landingProjects(l).length})
+                    </Link>
                   </li>
                 ))}
               </ul>

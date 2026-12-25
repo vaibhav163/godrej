@@ -5,12 +5,14 @@ import Footer from "./components/Footer.jsx";
 import Header from "./components/Header.jsx";
 import { ToastProvider } from "./components/Toast.jsx";
 import { CITIES } from "./config.js";
+import { LANDINGS } from "./data/landings.js";
 import { projectBySlug } from "./data/projects.js";
 import { startPhotoSafety } from "./lib/photoSafety.js";
 import About from "./pages/About.jsx";
 import CityPage from "./pages/CityPage.jsx";
 import Contact from "./pages/Contact.jsx";
 import Home from "./pages/Home.jsx";
+import LandingPage from "./pages/LandingPage.jsx";
 import NotFound from "./pages/NotFound.jsx";
 import ProjectDetail from "./pages/ProjectDetail.jsx";
 import Projects from "./pages/Projects.jsx";
@@ -69,6 +71,13 @@ export default function App() {
                 key={c.slug}
                 path={"/projects-in-" + c.slug}
                 element={<CityPage citySlug={c.slug} />}
+              />
+            ))}
+            {LANDINGS.map((l) => (
+              <Route
+                key={l.slug}
+                path={"/" + l.slug}
+                element={<LandingPage landingSlug={l.slug} />}
               />
             ))}
             <Route path="/blogs" element={<BlogList />} />
