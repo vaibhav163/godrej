@@ -502,3 +502,23 @@
 .blog-body .blog-hero{ height:460px; margin-top:4px; }
 @media (max-width:640px){ .blog-body img{ height:240px; } .blog-body .blog-hero{ height:260px; } }
 .blog-cta{ background:var(--surface); border:1px solid var(--line); border-top:4px solid var(--gold-bright); border-radius:var(--radius); padding:22px; margin:30px 0 18px; box-shadow:var(--shadow); }
+
+/* ---------- Floating Call + WhatsApp (preview 2026-12-29, Eldeco small size) ---------- */
+.float-actions{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom));z-index:90;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+.float-btn{display:inline-flex;align-items:center;gap:9px;padding:8px 15px 8px 11px;border-radius:999px;color:#fff;text-decoration:none;font-size:.85rem;line-height:1.15;box-shadow:0 10px 24px rgba(0,0,0,.28);transition:transform .15s,box-shadow .15s}
+.float-btn:hover{transform:translateY(-2px);color:#fff}
+.float-btn:focus-visible{outline:3px solid #d9b45b;outline-offset:2px}
+.float-btn svg{flex:0 0 auto}
+.float-call{background:linear-gradient(180deg,#123f7b,#0a2240);border:1px solid rgba(217,180,91,.65)}
+.float-call svg{color:#d9b45b}
+.float-wa{background:linear-gradient(180deg,#22c55e,#128c7e)}
+.float-text{display:flex;flex-direction:column}
+.float-text small{font-size:.60rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.88}
+.float-text strong{font-size:.85rem;font-weight:800;white-space:nowrap}
+@media(max-width:820px){
+ .float-actions{right:14px;bottom:calc(100px + env(safe-area-inset-bottom));gap:10px}
+ .float-btn{width:48px;height:48px;padding:0;border-radius:50%;justify-content:center}
+ .float-btn svg{width:23px;height:23px}
+ .float-text{display:none}
+}
+@media (prefers-reduced-motion: reduce){ .float-btn{transition:none} .float-btn:hover{transform:none} }
